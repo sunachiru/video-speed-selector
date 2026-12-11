@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>動画の再生速度</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <main class="panel">
+      <header class="header">
+        <p class="eyebrow">VIDEO SPEED SELECTOR</p>
+        <h1>動画の再生速度</h1>
+        <p class="intro">対象の動画を選び、再生速度を設定してください。</p>
+      </header>
+
+      <section class="step" aria-labelledby="video-step-title">
+        <h2 id="video-step-title"><span class="step-number">1</span>動画を選択</h2>
+        <label for="video-select">変更する動画</label>
+        <select id="video-select" disabled>
+          <option value="">動画を確認しています…</option>
+        </select>
+        <button id="refresh-button" class="secondary-button" type="button">動画を再読み込み</button>
+      </section>
+
+      <section class="step" aria-labelledby="speed-step-title">
+        <h2 id="speed-step-title"><span class="step-number">2</span>再生速度を設定</h2>
+        <div class="speed-value">
+          <label for="speed-range">再生速度</label>
+          <output id="speed-output" for="speed-range">1.0倍</output>
+        </div>
+        <input id="speed-range" type="range" min="0.5" max="3" step="0.1" value="1" disabled>
+        <div class="range-labels" aria-hidden="true">
+          <span>0.5倍</span>
+          <span>3.0倍</span>
+        </div>
+        <button id="apply-button" class="primary-button" type="button" disabled>速度を適用</button>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite">動画を確認しています…</p>
+    </main>
+  </body>
+</html>

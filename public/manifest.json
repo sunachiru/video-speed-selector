@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Video Speed Selector",
+  "version": "1.0.0",
+  "description": "ページ内の動画を選択して再生速度を変更します。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "動画の再生速度を変更",
+    "default_popup": "popup.html"
+  }
+}
